@@ -3,7 +3,6 @@
 Managing marketing data from multiple platforms is time-consuming and error-prone. Teams often struggle with pulling data from different ad accounts, analytics tools, and social media channels into one place. That is why using an [API Query Manager for marketing analytics](https://www.dataslayer.ai/api-query-manager) early in your workflow can save hours and ensure your data is accurate. 
 
 With multiple campaigns running at once, errors in reporting can mislead decision-making. A centralized query system keeps your metrics organized and makes cross-platform reporting much simpler. For marketers handling large datasets, this can be the difference between timely insights and missed opportunities.
-![ API Query Manager](https://docs.google.com/document/d/1wWIK9SIhY9IECQknGnitka4BOe5dn6WMToLwlYLnxUo/edit?tab=t.0)
 
 ## The Challenges of Manual Data Queries
 
